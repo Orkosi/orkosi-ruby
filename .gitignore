@@ -1,0 +1,14 @@
+# Built gems
+*.gem
+/pkg/
+
+# Bundler: a gem does not commit its lock file
+/Gemfile.lock
+/.bundle/
+/vendor/bundle/
+
+# Documentation, coverage and scratch
+/.yardoc/
+/doc/
+/coverage/
+/tmp/
